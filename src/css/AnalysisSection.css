@@ -1,0 +1,30 @@
+.analysis-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 12px;
+  height: 420px;           /* SAME HEIGHT AS IMAGE */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.10);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  color: #f3702a;
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 1px solid #817979;
+  padding-bottom: 6px;
+  margin-bottom: 6px;
+}
+
+.card-desc {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.chart-box {
+  flex: 1;
+  height: 260px;        /* SAME chart height */
+}
+

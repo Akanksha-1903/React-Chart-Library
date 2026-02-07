@@ -1,0 +1,33 @@
+.training-container {
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.training-container .analysis-card {
+  flex: 1;
+   /*min-height: 280px; */
+}
+
+.training-gauge {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.training-gauge svg {
+  width: 180px;
+}
+
+.training-value {
+  position: absolute;
+  font-size: 32px;
+  font-weight: 600;
+  color: #333;
+}
+
+

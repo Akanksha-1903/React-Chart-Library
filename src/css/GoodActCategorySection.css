@@ -1,0 +1,30 @@
+.good-act-card {
+  margin-top: 16px;
+  width: 100%;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #999;
+  padding-bottom: 6px;
+}
+
+.card-icons {
+  display: flex;
+  gap: 8px;
+}
+
+.card-icons .icon {
+  background: #ff6b3d;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 4px;
+}
+
+.good-act-chart {
+  height: 300px;
+  margin-top: 16px;
+}

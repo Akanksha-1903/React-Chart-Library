@@ -1,0 +1,27 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-item {
+  font-size: 14px;
+  color: #6c757d;
+  cursor: pointer;
+}
+
+.active-menu {
+  color: #ff6b2c;
+  font-weight: 600;
+  border-bottom: 3px solid #ff6b2c;
+  padding-bottom: 8px;
+}
+
+.btn-orange {
+  background-color: #ff6b2c;
+  color: white;
+  border-radius: 8px;
+  padding: 6px 10px;
+}
+
+.btn-orange:hover {
+  background-color: #e85a1f;
+}

@@ -1,0 +1,42 @@
+.competency-wrapper {
+  padding: 16px;
+}
+
+.competency-header {
+  background-color: #f36f2e;
+  color: #ffffff;
+  border-radius: 10px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  position: relative;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.competency-title {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.dropdown-btn {
+  position: absolute;
+  right: 16px;
+
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+
+  border: none;
+  background: #ffffff;
+  color: #555;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
